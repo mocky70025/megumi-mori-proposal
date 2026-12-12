@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>連絡帳を、無料で・安心して続けられる形に｜めぐみと森のようちえん さまへのご提案</title>
+<style>
+  :root {
+    --paper:#f6f1e7; --card:#fffdf8; --ink:#25302a; --sub:#5f6b63; --line:#e3dccb;
+    --green:#2f6b4f; --green2:#e3efe6; --amber:#c97d12; --amber2:#fbeed3; --red:#b8402f; --red2:#fbe6e1; --blue:#1d4f87; --blue2:#e5eef9;
+  }
+  * { box-sizing:border-box; }
+  html { scroll-snap-type:y proximity; }
+  body { margin:0; background:var(--paper); color:var(--ink); font-size:18px; line-height:1.85; letter-spacing:.04em;
+         font-family:-apple-system,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif; font-feature-settings:"palt" 1; }
+  .slide { position:relative; width:min(1080px, calc(100% - 32px)); margin:28px auto; background:var(--card); border:1px solid var(--line);
+           border-radius:20px; padding:clamp(28px,5vw,64px); aspect-ratio:16/9; display:flex; flex-direction:column; justify-content:center;
+           scroll-snap-align:center; overflow:clip; box-shadow:0 2px 0 rgba(0,0,0,.02); }
+  .slide .no { position:absolute; right:28px; bottom:18px; font-size:13px; color:var(--sub); }
+  .slide .brand { position:absolute; left:clamp(28px,5vw,64px); top:22px; font-size:13px; color:var(--green); font-weight:700; }
+  .slide.title { background:var(--green); color:#fff; border-color:var(--green); }
+  .slide.title .brand, .slide.title .no { color:#cfe3d6; }
+  h1 { font-size:clamp(28px,4.6vw,52px); line-height:1.4; margin:0 0 18px; letter-spacing:.03em; }
+  h2 { font-size:clamp(22px,3.2vw,36px); line-height:1.45; margin:0 0 20px; color:var(--green); letter-spacing:.03em; }
+  h3 { font-size:clamp(17px,1.9vw,21px); margin:0 0 6px; }
+  p { margin:0 0 12px; }
+  .lead { font-size:clamp(17px,2vw,22px); }
+  .sub { color:var(--sub); font-size:.9em; }
+  .title .sub { color:#cfe3d6; }
+  .grid { display:grid; gap:16px; }
+  .g2 { grid-template-columns:1fr 1fr; } .g3 { grid-template-columns:repeat(3,1fr); } .g4 { grid-template-columns:repeat(4,1fr); }
+  .box { background:var(--green2); border-radius:14px; padding:16px 18px; }
+  .box.amber { background:var(--amber2); } .box.red { background:var(--red2); } .box.blue { background:var(--blue2); } .box.plain { background:#fff; border:1px solid var(--line); }
+  .box b.big { display:block; font-size:clamp(26px,3.4vw,40px); line-height:1.2; color:var(--green); }
+  .tag { display:inline-block; font-size:13px; font-weight:700; border-radius:99px; padding:1px 12px; background:var(--green); color:#fff; margin-bottom:8px; }
+  .tag.amber { background:var(--amber); } .tag.blue { background:var(--blue); } .tag.red { background:var(--red); }
+  ul { margin:0; padding-left:1.2em; } li { margin-bottom:6px; }
+  table { width:100%; border-collapse:collapse; font-size:.92em; }
+  th, td { text-align:left; padding:8px 12px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { color:var(--sub); font-weight:600; font-size:.88em; }
+  td.ok::before { content:"✓ "; color:var(--green); font-weight:700; }
+  td.hl, th.hl { background:var(--green2); }
+  .flow { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; counter-reset:f; }
+  .flow > div { background:#fff; border:1px solid var(--line); border-radius:14px; padding:14px; position:relative; }
+  .flow > div::before { counter-increment:f; content:counter(f); position:absolute; top:-12px; left:12px; width:26px; height:26px; border-radius:50%; background:var(--green); color:#fff; text-align:center; line-height:26px; font-size:14px; font-weight:700; }
+  .flow time { display:block; color:var(--green); font-weight:700; font-size:1.05em; margin-bottom:4px; }
+  .phones { display:flex; gap:28px; align-items:center; }
+  .phones .text { flex:1; }
+  .phone { width:min(250px,40%); flex:none; border:7px solid #2b3a31; border-radius:30px; background:#fff; padding:10px; font-size:12.5px; line-height:1.6; letter-spacing:.02em; }
+  .phone .bar { height:5px; width:50px; background:#2b3a31; border-radius:9px; margin:0 auto 8px; }
+  .phone .hd { background:var(--green); color:#fff; border-radius:8px; padding:5px 8px; font-weight:700; display:flex; justify-content:space-between; }
+  .phone .st { display:flex; gap:4px; margin:6px 0; } .phone .st div { flex:1; border:1px solid var(--line); border-radius:6px; text-align:center; padding:2px 0; }
+  .phone .st b { display:block; font-size:16px; line-height:1.3; } .phone .st .r b { color:var(--red); }
+  .phone .miss { background:var(--amber2); color:#8a5a00; border-radius:8px; padding:4px 8px; margin-bottom:6px; font-weight:700; }
+  .phone .c { border:1px solid var(--line); border-radius:8px; padding:5px 8px; margin-bottom:5px; }
+  .phone .c.f { border-color:var(--red); background:var(--red2); } .phone .c .t { float:right; font-weight:700; } .phone .c.f .t { color:var(--red); }
+  .phone .c .n { background:var(--blue2); color:var(--blue); border-radius:6px; padding:1px 6px; margin-top:3px; font-weight:600; }
+  .phone .cap { color:var(--sub); font-size:11px; }
+  .tpl { background:#fff; border:1px solid var(--line); border-radius:8px; padding:6px 8px; font-family:ui-monospace,Menlo,monospace; font-size:11.5px; line-height:1.55; letter-spacing:0; white-space:pre; }
+  .bubble { border-radius:14px; padding:10px 14px; margin-bottom:8px; max-width:88%; font-size:.95em; }
+  .bubble.p { background:#fff; border:1px solid var(--line); } .bubble.s { background:var(--green2); margin-left:auto; }
+  .bubble small { display:block; color:var(--sub); font-size:.78em; }
+  .steps { display:grid; grid-template-columns:repeat(5,1fr); gap:10px; }
+  .steps > div { background:#fff; border:1px solid var(--line); border-radius:12px; padding:12px; font-size:.92em; }
+  .steps > div.now { background:var(--green2); border-color:var(--green); }
+  .steps b { display:block; color:var(--green); }
+  .nav-hint { text-align:center; color:var(--sub); font-size:14px; margin:24px 0 48px; }
+  .dense { font-size:15.5px; line-height:1.7; } .dense .box { padding:12px 16px; } .dense li { margin-bottom:2px; } .dense h2 { margin-bottom:14px; } .dense .grid { gap:12px; }
+  @media (max-width:760px) {
+    body { font-size:16px; }
+    .slide { aspect-ratio:auto; margin:16px auto; padding:44px 20px 40px; justify-content:flex-start; }
+    .g2,.g3,.g4,.flow,.steps { grid-template-columns:1fr; }
+    .phones { flex-direction:column; } .phone { width:min(280px,100%); }
+    .flow > div { margin-top:8px; }
+  }
+  @media print {
+    html { scroll-snap-type:none; } body { background:#fff; }
+    .slide { break-after:page; margin:0 auto; border-radius:0; width:100%; box-shadow:none; }
+    .nav-hint { display:none; }
+  }
+</style>
+</head>
+<body>
+
+<section class="slide title">
+  <div class="brand">めぐみと森のようちえん さまへのご提案</div>
+  <h1>連絡帳を、<br>無料で・安心して続けられる形に</h1>
+  <p class="lead">Google Classroom を使った置き換え案と、動く試作の報告です</p>
+  <p class="sub">2026年12月　提案者：学生ボランティア（神山）</p>
+  <div class="no">1 / 15</div>
+</section>
+
+<section class="slide">
+  <div class="brand">この資料でお伝えしたいこと</div>
+  <h2>まず、3つだけお伝えします</h2>
+  <div class="grid g3">
+    <div class="box"><span class="tag">1</span><h3>お聞きした困りごと</h3><p>12月10日の面談でお聞きした、連絡帳アプリの悩みを整理しました。</p></div>
+    <div class="box"><span class="tag">2</span><h3>動く試作を作りました</h3><p>無料のGoogleのサービスで、連絡帳の機能を実際に動かして確かめました。</p></div>
+    <div class="box amber"><span class="tag amber">3</span><h3>決めていただきたいこと</h3><p>実際に使うかどうか、そして細かい決めごとを、ご相談させてください。</p></div>
+  </div>
+  <p class="sub" style="margin-top:18px">まだ試作の段階です。すぐに切り替える提案ではありません。</p>
+  <div class="no">2 / 15</div>
+</section>
+
+<section class="slide">
+  <div class="brand">1. 現状</div>
+  <h2>連絡帳で使っているのは、ごく一部の機能です</h2>
+  <div class="grid g2">
+    <div>
+      <h3>実際に使っている機能</h3>
+      <ul>
+        <li>体温・睡眠時間・排泄の状況</li>
+        <li>前日の夕食・当日の朝食</li>
+        <li>自由記入欄</li>
+        <li>特定の家庭への個別連絡</li>
+        <li>まだ出していない家庭への督促</li>
+      </ul>
+    </div>
+    <div class="box amber">
+      <h3>気になっていること</h3>
+      <ul>
+        <li>いつ有料になるか分からない</li>
+        <li>無料で使う代わりに、年6回の写真提出が必要で負担になっている</li>
+      </ul>
+      <p class="sub" style="margin-top:10px">いずれも12月10日の面談でお聞きした内容です。</p>
+    </div>
+  </div>
+  <div class="no">3 / 15</div>
+</section>
+
+<section class="slide">
+  <div class="brand">2. 目指す姿</div>
+  <h2>こんな連絡帳になれば、と考えました</h2>
+  <div class="grid g4">
+    <div class="box"><b class="big">0円</b><h3>無料で続く</h3><p>写真提出のような条件がなく、有料化の心配がない形。</p></div>
+    <div class="box"><b class="big">安心</b><h3>安全に預かる</h3><p>子どもの健康の情報を、見てよい人だけが見られる形。</p></div>
+    <div class="box"><b class="big">毎日</b><h3>見てもらえる</h3><p>アプリの通知で気づき、毎日の習慣になる形。</p></div>
+    <div class="box"><b class="big">1画面</b><h3>山でも見られる</h3><p>活動中に、スマホ1つで全員の様子が分かる形。</p></div>
+  </div>
+  <p class="sub" style="margin-top:18px">「メールだと見てもらえない。アプリだから毎日見てもらえる」というお話を大事にしました。</p>
+  <div class="no">4 / 15</div>
+</section>
+
+<section class="slide">
+  <div class="brand">3. 提案</div>
+  <h2>Google Classroom を連絡帳として使います</h2>
+  <p class="lead">学校でよく使われる、Googleの無料アプリです。保護者は「アプリを入れて参加する」だけで始められます。</p>
+  <table>
+    <tr><th></th><th>無料</th><th>通知で気づける</th><th>未提出が自動で分かる</th><th>1対1のやりとり</th></tr>
+    <tr><td>メール ＋ 回答フォーム</td><td class="ok">はい</td><td>メールは見落とされやすい</td><td>集計の手間がある</td><td>メールで可能</td></tr>
+    <tr><td class="hl"><b>Classroom</b></td><td class="hl ok">はい</td><td class="hl ok">アプリの通知</td><td class="hl ok">提出状況が自動で出る</td><td class="hl ok">限定公開コメント</td></tr>
+  </table>
+  <p class="sub" style="margin-top:12px">足りない部分（記録の一覧表、山でのスマホ画面、自動の督促）は、Googleの自動化の仕組み（Apps Script）で補います。</p>
+  <div class="no">5 / 15</div>
+</section>
+
+<section class="slide">
+  <div class="brand">4. 1日の流れ</div>
+  <h2>毎日の流れは、ほぼ自動です</h2>
+  <div class="flow">
+    <div><time>前の晩 20時ごろ</time>翌日の「れんらくちょう」の質問が、保護者のスマホに届きます。</div>
+    <div><time>朝</time>保護者が、決まった形の文を書きかえて送ります。送ると「提出済み」になります。</div>
+    <div><time>朝 8時ごろ</time>まだ出していない家庭<b>だけ</b>に、お知らせの通知が届きます。</div>
+    <div><time>活動中</time>職員は山の中で、スマホ1画面で全員の様子を見ます。10分おきに最新になります。</div>
+  </div>
+  <p class="sub" style="margin-top:22px">園は、毎日の質問を出す作業と、提出の集計をしなくてよくなります。土日の分は作りません。</p>
+  <div class="no">6 / 15</div>
+</section>
+
+<section class="slide">
+  <div class="brand">5. 保護者の画面</div>
+  <h2>保護者は、書きかえて送るだけです</h2>
+  <div class="phones">
+    <div class="text">
+      <p>質問の説明欄に、書き方の見本を載せておきます。保護者は見本をコピーして、数字や食事を書きかえて送るだけです。</p>
+      <ul>
+        <li>送ると自動で「提出済み」になります</li>
+        <li>他の家庭の回答は見えません</li>
+        <li>兄弟がいる家庭は、子どもごとに分けて書けます（相談）</li>
+      </ul>
+    </div>
+    <div class="phone">
+      <div class="bar"></div>
+      <div class="hd"><span>12/15 れんらくちょう</span></div>
+      <p class="cap" style="margin:6px 0 4px">下の文をコピーして、書きかえて送ってください。</p>
+      <div class="tpl">体温：36.5
+就寝：20:30
+起床：6:30
+排泄：あり
+夕食：ごはん、みそ汁、魚
+朝食：パン、バナナ
+連絡：</div>
+      <div style="background:var(--green);color:#fff;text-align:center;border-radius:8px;padding:4px;margin-top:8px;font-weight:700">送信</div>
+    </div>
+  </div>
+  <div class="no">7 / 15</div>
+</section>
+
+<section class="slide">
+  <div class="brand">6. 職員の画面</div>
+  <h2>山の中でも、1画面で全員が分かります</h2>
+  <div class="phones">
+    <div class="phone">
+      <div class="bar"></div>
+      <div class="hd"><span>12/15</span><span>提出 4/5</span></div>
+      <div class="st"><div><b>4</b>提出</div><div class="r"><b>1</b>未提出</div><div class="r"><b>1</b>37.5℃〜</div><div><b>2</b>連絡</div></div>
+      <div class="miss">未提出 1人：すずき はなこ</div>
+      <div class="c f"><span class="t">37.8℃</span><b>やまだ たろう</b><br>睡眠 9.5h　排泄 あり<div class="n">連絡：少し鼻水があります</div></div>
+      <div class="c"><span class="t">36.6℃</span><b>さとう けんた</b><br>睡眠 10h　排泄 あり<div class="n">連絡：昨日少し咳がありました</div></div>
+    </div>
+    <div class="text">
+      <p class="sub">※名前や数字は、すべて試作用の架空のものです。</p>
+      <ul>
+        <li><b>熱のある子</b>が赤で、一番上に出ます</li>
+        <li><b>連絡のある子</b>が、青で目立ちます</li>
+        <li><b>未提出の家庭</b>の名前が分かり、ボタン1つで督促を送れます</li>
+        <li>名前で探せます。画面は5分おきに自動で更新されます</li>
+      </ul>
+      <p class="sub">電波が弱い場所では開けない可能性があります。出発前に一度開いておく方法などを、ご相談したいです。</p>
+    </div>
+  </div>
+  <div class="no">8 / 15</div>
+</section>
+
+<section class="slide">
+  <div class="brand">7. 個別連絡</div>
+  <h2>家庭と1対1で、やりとりできます</h2>
+  <div class="phones">
+    <div class="text">
+      <p>「ご連絡用」という課題を1年間ずっと置いておき、その中の<b>限定公開コメント</b>でやりとりします。その家庭と職員にだけ見え、他の家庭には見えません。</p>
+      <ul>
+        <li>家庭が書くと、職員のメールに通知が届きます</li>
+        <li>職員は、<b>そのメールに返信するだけ</b>で返せます</li>
+        <li>返事は、家庭の画面に出ます</li>
+      </ul>
+      <p class="sub">毎日の質問とは分けるので、やりとりが日付ごとに散らばりません。</p>
+    </div>
+    <div style="flex:1">
+      <div class="bubble p"><small>保護者</small>熱があるので、迎えをお願いします。</div>
+      <div class="bubble s"><small>職員（メールから返信）</small>了解です。すぐお迎えの準備をします。</div>
+    </div>
+  </div>
+  <div class="no">9 / 15</div>
+</section>
+
+<section class="slide">
+  <div class="brand">8. 試作の結果</div>
+  <h2>ここまで、実際に動かして確かめました</h2>
+  <div class="grid g2">
+    <div>
+      <table>
+        <tr><td class="ok">毎日の質問を、スクリプトで自動投稿</td></tr>
+        <tr><td class="ok">提出した家庭と、回答の中身を読み取る</td></tr>
+        <tr><td class="ok">未提出の家庭<b>だけ</b>に督促。通知もその家庭だけに届く</td></tr>
+        <tr><td class="ok">回答を一覧表に自動で書き出し（睡眠時間は自動計算、発熱は赤）</td></tr>
+        <tr><td class="ok">家庭と職員の1対1のやりとり（メール返信を含む）</td></tr>
+        <tr><td class="ok">職員用のスマホ画面を公開して表示</td></tr>
+      </table>
+    </div>
+    <div class="box amber">
+      <span class="tag amber">まだ確かめていないこと</span>
+      <ul>
+        <li>時刻になると、本当に自動で動くか（動かす設定までは済んでいます）</li>
+        <li>スマホへの通知の届き方（アプリ）</li>
+        <li>家庭が増えたとき、個別連絡を見分けやすいか</li>
+        <li>山の中での電波の状態</li>
+        <li>実際の保護者の使いやすさ</li>
+      </ul>
+    </div>
+  </div>
+  <p class="sub" style="margin-top:12px">試作は、テスト用のアカウントと架空のデータで行いました。本物の子どもの情報は使っていません。</p>
+  <div class="no">10 / 15</div>
+</section>
+
+<section class="slide dense">
+  <div class="brand">9. 安全面</div>
+  <h2>子どもの健康の情報を、慎重に扱います</h2>
+  <div class="grid g2">
+    <div class="box"><h3>見られる人を絞る</h3><ul><li>記録の一覧表は、職員だけに共有します</li><li>「リンクを知っている全員」の共有は使いません</li><li>保護者は、自分の家庭の分しか見えません</li></ul></div>
+    <div class="box"><h3>アカウントを守る</h3><ul><li>本番は<b>園専用のGoogleアカウント</b>で作り、2段階認証を必須にします</li><li>職員が辞めたら、その日のうちに権限を外します</li><li>保護者の参加コードは、参加が終わったら無効にします</li></ul></div>
+    <div class="box"><h3>始める前に</h3><ul><li>目的・扱う項目・見られる人・保管期間を書いた紙を渡し、同意をもらいます</li></ul></div>
+    <div class="box amber"><h3>正直にお伝えすること</h3><ul><li>職員の個人のアカウントには、園から2段階認証を必須にできません</li><li>職員の端末の扱い（私物か園のものか）を決める必要があります</li></ul></div>
+  </div>
+  <div class="no">11 / 15</div>
+</section>
+
+<section class="slide">
+  <div class="brand">10. 費用</div>
+  <h2>費用は0円で、条件もありません</h2>
+  <div class="grid g2">
+    <div class="box"><b class="big">0円</b><p>Google Classroom・スプレッドシート・自動化の仕組みは、個人のアカウントで無料です。クラスの参加人数は250人までなので、足ります。</p></div>
+    <div>
+      <ul>
+        <li>写真の提出などの条件は、ありません</li>
+        <li>仕組みは、園のGoogleアカウントの中に置きます。作った人がいなくなっても、手順書があれば園で動かし続けられるようにします</li>
+        <li>自動化が止まった日は、職員が手で質問を出します（手順書に書きます）</li>
+      </ul>
+      <p class="sub">Googleの無料サービスの条件は、将来変わる可能性があります。その点は、はいチーズ!も同じです。</p>
+    </div>
+  </div>
+  <div class="no">12 / 15</div>
+</section>
+
+<section class="slide">
+  <div class="brand">11. 進め方</div>
+  <h2>少しずつ、無理なく進めます</h2>
+  <div class="steps">
+    <div class="now"><b>① 試作</b>テスト用で動作を確認<br><span class="sub">（ここまで済み）</span></div>
+    <div><b>② 少人数で試す</b>職員と数家庭で、2週間ほど<br><span class="sub">はいチーズ!と並行して使います</span></div>
+    <div><b>③ 説明</b>保護者に、入り方・書き方の資料をお渡しします</div>
+    <div><b>④ 全家庭で開始</b>はいチーズ!の連絡帳を止めます</div>
+    <div><b>⑤ 手順書</b>毎日の確認・困ったとき・年度替わりの作業</div>
+  </div>
+  <p class="sub" style="margin-top:20px">途中でやめることもできます。はいチーズ!は、②の間は止めません。</p>
+  <div class="no">13 / 15</div>
+</section>
+
+<section class="slide">
+  <div class="brand">12. 決めていただきたいこと</div>
+  <h2>園で決めていただきたい点です</h2>
+  <div class="grid g2">
+    <ul>
+      <li>質問を出す時刻と、締め切り時刻（案：前日20時／当日8時半）</li>
+      <li>督促は何回にするか（案：1回）</li>
+      <li>体温で注意する基準（案：37.5℃以上）</li>
+      <li>欠席・お迎え時間の連絡も、この仕組みで受けるか</li>
+    </ul>
+    <ul>
+      <li>兄弟がいる家庭の書き方</li>
+      <li>職員の端末（私物か、園のものか）</li>
+      <li>記録の保管期間（案：卒園・退園の翌年度末まで）</li>
+      <li>アカウントの管理者（案：園長ともう1人）</li>
+    </ul>
+  </div>
+  <p class="sub" style="margin-top:14px">仮の案は入れてありますが、すべて園のみなさんで決めていただくものです。詳しくは仕様書にまとめています。</p>
+  <div class="no">14 / 15</div>
+</section>
+
+<section class="slide title">
+  <div class="brand">次のステップ</div>
+  <h1>まずは、試作を<br>触っていただけませんか</h1>
+  <p class="lead">実際の画面を見ながら、使えそうか、足りないところはどこかを教えてください。</p>
+  <ul class="lead" style="margin-top:6px">
+    <li>試作を一緒に見る時間をいただく（オンラインで15〜30分）</li>
+    <li>② の「少人数で試す」に、協力いただけそうな家庭があるか</li>
+    <li>ご意見・ご質問は、面談またはメールで</li>
+  </ul>
+  <div class="no">15 / 15</div>
+</section>
+
+<p class="nav-hint">スクロールして読み進めてください ／ この資料は、関係者向けに限定して共有しています</p>
+</body>
+</html>
