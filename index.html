@@ -65,6 +65,23 @@
   .nav.l { left:0; } .nav.r { right:0; }
   #rot { display:none; position:fixed; top:8px; left:50%; transform:translateX(-50%); background:#fff3d6; color:#8a5a00; font-size:13px; padding:4px 12px; border-radius:99px; z-index:7; white-space:nowrap; }
   @media (max-aspect-ratio: 1/1) { #rot { display:block; } }
+  /* larger type, fixed heading position */
+  .slide { padding:64px 72px 48px; justify-content:flex-start; font-size:30px; line-height:1.7; }
+  .slide.title { justify-content:center; padding:72px 84px; }
+  .slide .brand { left:72px; top:24px; font-size:20px; }
+  .slide > h2 { font-size:48px; margin:0 0 22px; padding-bottom:12px; border-bottom:3px solid var(--line); white-space:nowrap; }
+  .body { flex:1; min-height:0; display:flex; flex-direction:column; justify-content:center; }
+  h3 { font-size:32px; }
+  .sub { font-size:24px; } .title .lead { font-size:34px; }
+  .callout { font-size:30px; margin-bottom:22px; }
+  .callout i { width:42px; height:42px; line-height:42px; font-size:23px; margin-top:3px; }
+  table { font-size:25px; } th { font-size:23px; } th, td { padding:20px 10px; }
+  .flow > div { font-size:29px; padding:34px 22px 26px; } .flow time { font-size:28px; margin-bottom:14px; }
+  .cap { font-size:20px; text-align:center; }
+  .phone { width:350px; } .phone .view { height:auto; } .phone img { width:100%; }
+  .col4 { display:grid; grid-template-columns:1fr 1fr; gap:0 36px; margin-top:34px; }
+  .g4 h3 { font-size:26px; white-space:nowrap; letter-spacing:0; } .g4 .box { padding:22px 18px; }
+  td, th { white-space:nowrap; } td:first-child { width:300px; }
   @media print {
     @page { size:1280px 720px; margin:0; }
     html, body { overflow:visible; height:auto; background:#fff; }
@@ -87,17 +104,20 @@
 <section class="slide">
   <div class="brand">本資料の目的</div>
   <h2>本資料の要点（3点）</h2>
+  <div class="body">
   <div class="grid g3">
     <div class="box"><span class="tag">1</span><h3>伺った困りごと</h3><p>12月10日の面談で伺った、連絡帳アプリの悩みを整理した。</p></div>
     <div class="box"><span class="tag">2</span><h3>動く試作の作成</h3><p>無料のGoogleのサービスで、連絡帳の機能を実際に動作させて検証した。</p></div>
     <div class="box amber"><span class="tag amber">3</span><h3>決定を要する事項</h3><p>採用の可否と細部の取り決めについて、相談したい。</p></div>
   </div>
   <p class="sub" style="margin-top:26px">現段階は試作であり、すぐに切り替える提案ではない。</p>
+  </div>
 </section>
 
 <section class="slide">
   <div class="brand">1. 現状</div>
   <h2>連絡帳で使用している機能は、ごく一部</h2>
+  <div class="body">
   <div class="row">
     <div class="col box plain">
       <h3>実際に使用している機能</h3>
@@ -118,23 +138,27 @@
       <p class="sub" style="margin-top:16px">12月10日の面談で伺った内容。</p>
     </div>
   </div>
+  </div>
 </section>
 
 <section class="slide">
   <div class="brand">2. 目指す姿</div>
   <h2>目指す連絡帳の姿</h2>
+  <div class="body">
   <div class="grid g4">
-    <div class="box"><span class="big">0円</span><h3>無料で続く</h3><p style="font-size:23px">写真提出などの条件がない</p></div>
-    <div class="box"><span class="big">安心</span><h3>安全に管理する</h3><p style="font-size:23px">閲覧できる人を限定する</p></div>
-    <div class="box"><span class="big">毎日</span><h3>確実に届く</h3><p style="font-size:23px">通知で気づき、毎日の習慣になる</p></div>
-    <div class="box"><span class="big">1画面</span><h3>山でも確認できる</h3><p style="font-size:23px">スマホ1つで全員の様子を把握できる</p></div>
+    <div class="box"><span class="big">0円</span><h3>無料で続く</h3><p style="font-size:27px">写真提出などの条件がない</p></div>
+    <div class="box"><span class="big">安心</span><h3>安全に管理する</h3><p style="font-size:27px">閲覧できる人を限定する</p></div>
+    <div class="box"><span class="big">毎日</span><h3>確実に届く</h3><p style="font-size:27px">通知で気づき、毎日の習慣になる</p></div>
+    <div class="box"><span class="big">1画面</span><h3>山でも確認できる</h3><p style="font-size:27px">スマホ1つで全員の様子を把握できる</p></div>
   </div>
   <p class="sub" style="margin-top:28px">「メールでは見てもらえない。アプリだからこそ毎日見てもらえる」との意見を重視した。</p>
+  </div>
 </section>
 
 <section class="slide">
   <div class="brand">3. 提案</div>
   <h2>Google Classroom を連絡帳として活用する</h2>
+  <div class="body">
   <p>学校で広く使われている、Googleの無料アプリ。保護者は、アプリを入れて参加するだけで利用を開始できる。</p>
   <table>
     <tr><th></th><th>無料</th><th>通知で気づける</th><th>未提出の把握</th><th>1対1のやりとり</th></tr>
@@ -142,11 +166,13 @@
     <tr class="hl"><td><b>Classroom</b></td><td class="ok">可</td><td class="ok">アプリの通知</td><td class="ok">自動で表示</td><td class="ok">限定公開コメント</td></tr>
   </table>
   <p class="sub" style="margin-top:20px">不足する機能は、Googleの自動化の仕組み（Apps Script）で補う。</p>
+  </div>
 </section>
 
 <section class="slide">
   <div class="brand">4. 1日の流れ</div>
   <h2>毎日の運用は、ほぼ自動化される</h2>
+  <div class="body">
   <div class="flow">
     <div><span class="n">1</span><time>前夜 20時ごろ</time>翌日分の質問が、保護者のスマホに届く。</div>
     <div><span class="n">2</span><time>朝</time>見本の文を書きかえて送信すると、提出済みになる。</div>
@@ -154,54 +180,53 @@
     <div><span class="n">4</span><time>活動中</time>職員は、山の中でもスマホ1画面で全員の様子を確認する。</div>
   </div>
   <p class="sub" style="margin-top:36px">質問の作成と提出の集計は不要。土日の分は作成しない。</p>
+  </div>
 </section>
 
 <section class="slide">
   <div class="brand">5. 保護者の画面（試作の実画面）</div>
-  <div class="row center">
+  <h2>保護者は、書きかえて送るだけ</h2>
+  <div class="body"><div class="row center">
     <div class="col">
-      <h2 style="font-size:40px">保護者の操作は、見本の書きかえと送信のみ</h2>
-      <div class="callout"><i>1</i><div>説明欄の見本をコピーし、書きかえる</div></div>
-      <div class="callout"><i>2</i><div>送信すると、自動で提出済みになる</div></div>
-      <div class="callout"><i>3</i><div>他の家庭の回答は閲覧できない</div></div>
+      <div class="callout"><i>1</i><div>見本をコピーして書きかえる</div></div>
+      <div class="callout"><i>2</i><div>送信で自動的に提出済み</div></div>
+      <div class="callout"><i>3</i><div>他の家庭の回答は見えない</div></div>
     </div>
-    <div style="flex:none;width:740px">
-      <div class="shot"><div style="aspect-ratio:1500/715;overflow:hidden"><img src="img/parent-question.jpg" alt="保護者の画面（れんらくちょう）"></div></div>
-      <div class="cap">保護者アカウントでの表示（ブラウザ版。アプリでも同内容）</div>
+    <div style="flex:none;width:660px">
+      <div class="shot"><img src="img/question-crop.jpg" alt="保護者の画面（れんらくちょう）"></div>
+      <div class="cap">保護者アカウントでの表示（ブラウザ版）</div>
     </div>
-  </div>
+  </div></div>
 </section>
 
 <section class="slide">
   <div class="brand">6. 職員の画面（試作の実画面）</div>
-  <div class="row center">
-    <div>
-      <div class="phone"><div class="view"><img src="img/staff-screen.png" alt="職員用スマホ画面"></div></div>
-      <div class="cap" style="text-align:center">試作の画面（名前と数字は架空）</div>
+  <h2>山の中でも、1画面で全員を把握</h2>
+  <div class="body"><div class="row center" style="gap:64px">
+    <div style="flex:none">
+      <div class="phone" style="width:278px"><div class="view"><img src="img/staff-crop.jpg" alt="職員用スマホ画面"></div></div>
+      <div class="cap">試作の画面（名前と数字は架空）</div>
     </div>
     <div class="col">
-      <h2 style="font-size:40px">山の中でも、1画面で全員を把握</h2>
-      <div class="callout red"><i>1</i><div><b>発熱のある園児</b>を赤で表示し、最上部に配置</div></div>
-      <div class="callout blue"><i>2</i><div><b>連絡のある園児</b>を青で強調</div></div>
-      <div class="callout amber"><i>3</i><div><b>未提出の家庭</b>を表示し、ボタン1つで督促</div></div>
-      <div class="callout"><i>4</i><div>名前で検索可能。5分ごとに自動更新</div></div>
+      <div class="callout red"><i>1</i><div><b>発熱のある園児</b>は赤で最上部</div></div>
+      <div class="callout blue"><i>2</i><div><b>連絡のある園児</b>は青で強調</div></div>
+      <div class="callout amber"><i>3</i><div><b>未提出の家庭</b>へボタン1つで督促</div></div>
+      <div class="callout"><i>4</i><div>名前検索と5分ごとの自動更新</div></div>
     </div>
-  </div>
+  </div></div>
 </section>
 
 <section class="slide">
   <div class="brand">7. 記録（試作の実画面）</div>
-  <h2 style="font-size:40px;margin-bottom:18px">回答を一覧表へ自動で書き出し</h2>
-  <div class="row center">
-    <div style="flex:none;width:700px">
-      <div class="shot"><img src="img/record-sheet.jpg" alt="記録シート"></div>
-      <div class="cap">試作の記録シート（名前と数字は架空）</div>
-    </div>
-    <div class="col" style="font-size:25px">
-      <div class="callout red"><i>1</i><div>発熱の疑いがある体温を<b>赤</b>で表示</div></div>
-      <div class="callout amber"><i>2</i><div>未提出の家庭を<b>黄色</b>で表示</div></div>
-      <div class="callout"><i>3</i><div>睡眠時間を、就寝・起床から<b>自動計算</b></div></div>
-      <div class="callout blue"><i>4</i><div>日付ごとに蓄積され、後から参照可能</div></div>
+  <h2>回答を一覧表へ自動で書き出し</h2>
+  <div class="body">
+    <div class="shot"><img src="img/record-crop.jpg" alt="記録シート"></div>
+    <div class="cap">試作の記録シート（名前と数字は架空）</div>
+    <div class="col4">
+      <div class="callout red"><i>1</i><div>高い体温は<b>赤</b>で表示</div></div>
+      <div class="callout amber"><i>2</i><div>未提出は<b>黄色</b>で表示</div></div>
+      <div class="callout"><i>3</i><div>睡眠時間は<b>自動計算</b></div></div>
+      <div class="callout blue"><i>4</i><div>日付ごとに蓄積し、後から参照</div></div>
     </div>
   </div>
 </section>
@@ -209,47 +234,52 @@
 <section class="slide">
   <div class="brand">8. 督促</div>
   <h2>未提出の家庭にのみ、督促を通知</h2>
+  <div class="body">
   <div class="grid g2">
     <div class="box"><span class="tag">自動</span><h3>決めた時刻に自動で</h3><p>毎朝8時ごろ、未提出の家庭<b>のみ</b>へ自動で通知する。</p></div>
     <div class="box blue"><span class="tag" style="background:var(--blue)">手動</span><h3>任意のタイミングで</h3><p>職員用画面のボタンで、いつでも送信できる。</p></div>
   </div>
   <p style="margin-top:28px">試作では、提出済みの家庭に通知が<b>届かない</b>ことを確認した。</p>
   <p class="sub">督促の回数と時刻は、園で決定する。</p>
-</section>
-
-<section class="slide">
-  <div class="brand">9. 個別連絡（試作の実画面）</div>
-  <h2 style="font-size:42px;margin-bottom:18px">家庭と1対1でやりとり可能</h2>
-  <div class="row center">
-    <div style="flex:none;width:690px">
-      <div class="shot"><img src="img/parent-contact.jpg" alt="ご連絡用の限定公開コメント"></div>
-      <div class="cap">保護者側の「ご連絡用」。右側が限定公開コメント</div>
-    </div>
-    <div class="col" style="font-size:24px;line-height:1.6">
-      <div class="callout"><i>1</i><div>年間を通して使用する<b>「ご連絡用」</b>の中で実施</div></div>
-      <div class="callout blue"><i>2</i><div>当該家庭と職員<b>のみ</b>が閲覧可能</div></div>
-      <div class="callout amber"><i>3</i><div>職員は<b>通知メールへの返信のみ</b>で対応</div></div>
-    </div>
   </div>
 </section>
 
 <section class="slide">
+  <div class="brand">9. 個別連絡（試作の実画面）</div>
+  <h2>家庭と1対1でやりとり可能</h2>
+  <div class="body"><div class="row center" style="gap:56px">
+    <div style="flex:none;width:540px">
+      <div class="shot"><img src="img/contact-crop.jpg" alt="ご連絡用の限定公開コメント"></div>
+      <div class="cap">保護者側の「ご連絡用」の限定公開コメント</div>
+    </div>
+    <div class="col">
+      <div class="callout"><i>1</i><div>年間を通して<b>「ご連絡用」</b>を使用</div></div>
+      <div class="callout blue"><i>2</i><div>当該家庭と職員<b>のみ</b>が閲覧</div></div>
+      <div class="callout amber"><i>3</i><div>職員は<b>通知メールに返信</b>するだけ</div></div>
+    </div>
+  </div></div>
+</section>
+
+<section class="slide">
   <div class="brand">10. 安全面</div>
-  <h2 style="margin-bottom:22px">子どもの健康情報を、慎重に取り扱う</h2>
-  <div class="grid g2" style="font-size:23px;line-height:1.55">
-    <div class="box"><h3 style="font-size:26px">閲覧者の限定</h3><ul><li>記録の一覧表は、職員のみに共有</li><li>保護者は、自家庭の分のみ閲覧可能</li></ul></div>
-    <div class="box"><h3 style="font-size:26px">アカウントの保護</h3><ul><li>本番は<b>園専用のGoogleアカウント</b>で運用し、2段階認証を必須とする</li><li>職員の退職時は、当日中に権限を削除する</li></ul></div>
-    <div class="box"><h3 style="font-size:26px">開始前の対応</h3><ul><li>目的・項目・閲覧者・保管期間を記した書面で、同意を得る</li></ul></div>
-    <div class="box amber"><h3 style="font-size:26px">留意事項</h3><ul><li>職員の個人アカウントには、園側で2段階認証を必須にできない</li><li>職員の端末（私物か園所有か）の取り扱いを決定する必要がある</li></ul></div>
+  <h2>子どもの健康情報を、慎重に取り扱う</h2>
+  <div class="body">
+  <div class="grid g2" style="font-size:25px;line-height:1.55">
+    <div class="box"><h3 style="font-size:30px">閲覧者の限定</h3><ul><li>記録の一覧表は、職員のみに共有</li><li>保護者は、自家庭の分のみ閲覧可能</li></ul></div>
+    <div class="box"><h3 style="font-size:30px">アカウントの保護</h3><ul><li>本番は<b>園専用のGoogleアカウント</b>で運用し、2段階認証を必須とする</li><li>職員の退職時は、当日中に権限を削除する</li></ul></div>
+    <div class="box"><h3 style="font-size:30px">開始前の対応</h3><ul><li>目的・項目・閲覧者・保管期間を記した書面で、同意を得る</li></ul></div>
+    <div class="box amber"><h3 style="font-size:30px">留意事項</h3><ul><li>職員の個人アカウントには、園側で2段階認証を必須にできない</li><li>職員の端末（私物か園所有か）の取り扱いを決定する必要がある</li></ul></div>
+  </div>
   </div>
 </section>
 
 <section class="slide">
   <div class="brand">11. 費用</div>
   <h2>費用は0円、利用条件もなし</h2>
+  <div class="body">
   <div class="row center">
     <div class="box" style="flex:none;width:380px;text-align:center"><span class="big" style="font-size:96px">0円</span><p style="font-size:22px">Classroom・スプレッドシート・自動化は無料</p></div>
-    <div class="col" style="font-size:25px">
+    <div class="col" style="font-size:30px">
       <ul>
         <li>写真提出などの条件はなし</li>
         <li>仕組みは園のGoogleアカウント内に置き、手順書により園で継続運用できるようにする</li>
@@ -258,12 +288,14 @@
       <p class="sub" style="margin-top:14px">Googleの無料提供の条件は、将来変更される可能性がある。</p>
     </div>
   </div>
+  </div>
 </section>
 
 <section class="slide">
   <div class="brand">12. 決定を要する事項</div>
-  <h2 style="margin-bottom:22px">園で決定を要する事項</h2>
-  <div class="grid g2" style="font-size:24px;line-height:1.6">
+  <h2>園で決定を要する事項</h2>
+  <div class="body">
+  <div class="grid g2" style="font-size:29px;line-height:1.7">
     <ul>
       <li>質問の投稿時刻と締め切り（案：前日20時／当日8時半）</li>
       <li>督促の回数（案：1回）</li>
@@ -278,6 +310,7 @@
     </ul>
   </div>
   <p class="sub" style="margin-top:20px">案は仮のものであり、すべて園の判断に委ねる。</p>
+  </div>
 </section>
 
 <section class="slide title">
